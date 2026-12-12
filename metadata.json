@@ -1,0 +1,6 @@
+{
+  "name": "Quality Inspection & Defect Analysis System",
+  "description": "Portfolio-ready manufacturing quality inspection, defect classification, batch yield analytics, and CAPA tracking system with simulated inspection records and Python dashboard deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

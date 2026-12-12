@@ -1,4 +1,5 @@
 # Manufacturing Quality Inspection & Defect Analysis System
+<img width="1888" height="821" alt="Screenshot 2026-12-12 123929" src="https://github.com/user-attachments/assets/eb5ccdcb-d15d-4f51-a73c-e1516f6cdbeb" />
 
 A practical, portfolio-ready manufacturing quality inspection and defect tracking system demonstrating applied knowledge of quality inspection workflows, AQL sampling concepts, five-category defect classification, Pareto (80/20) root-cause prioritization, batch yield tracking, and Corrective and Preventive Action (CAPA) engineering.
 
